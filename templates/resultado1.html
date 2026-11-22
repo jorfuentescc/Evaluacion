@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h2>Resultado</h2>
+
+    <p><strong>Promedio:</strong> {{ promedio }}</p>
+
+    <p><strong>Asistencia:</strong> {{ asistencia }}%</p>
+
+    <p><strong>Estado:</strong> {{ estado }}</p>
+
+    <a href="/ejercicio1">Volver</a>
+
+</div>
+
+</body>
+</html>

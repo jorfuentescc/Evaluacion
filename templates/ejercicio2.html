@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h2>Nombre Más Largo</h2>
+
+    <form action="/procesar2" method="POST">
+
+        <label>Nombre 1</label>
+        <input type="text" name="nombre1" required>
+
+        <label>Nombre 2</label>
+        <input type="text" name="nombre2" required>
+
+        <label>Nombre 3</label>
+        <input type="text" name="nombre3" required>
+
+        <button type="submit">
+            Procesar
+        </button>
+
+    </form>
+
+    {% if resultado %}
+
+        <hr>
+
+        <h3>Resultado</h3>
+
+        <p>
+            Nombre con más caracteres:
+            <strong>{{ nombre }}</strong>
+        </p>
+
+        <p>
+            Cantidad de caracteres:
+            <strong>{{ cantidad }}</strong>
+        </p>
+
+    {% endif %}
+
+    <a href="/">Volver</a>
+
+</div>
+
+</body>
+</html>
